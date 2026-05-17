@@ -1,0 +1,10 @@
+sqlalchemy
+fastapi
+requests
+uvicorn
+python-multipart
+python-dotenv
+apscheduler
+gunicorn
+pydantic-settings
+pydantic
